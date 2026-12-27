@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-const API = "http://localhost:8000";
+const API = import.meta.env.VITE_API_URL || "http://localhost:8000";
 const TYPES = ["all", "bill", "event", "recipe", "shopping", "other"];
 const COLORS = {
   bill: "bg-rose-200", event: "bg-violet-200", recipe: "bg-emerald-200",

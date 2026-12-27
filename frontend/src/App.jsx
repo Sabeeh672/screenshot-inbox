@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import CardList from "./CardList.jsx";
 
-const API = "http://localhost:8000";
+const API = import.meta.env.VITE_API_URL || "http://localhost:8000";
 const field = "w-full rounded-lg border border-slate-300 bg-white p-2.5 focus:outline-2 focus:outline-ink";
 
 async function request(path, options) {
